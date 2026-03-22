@@ -1,0 +1,189 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: -apple-system, sans-serif;
+}
+
+body {
+  color: #333;
+  background: linear-gradient(120deg, #fdfbfb, #fce4ec, #e3f2fd);
+  background-size: 300% 300%;
+  animation: bgMove 12s ease infinite;
+}
+
+@keyframes bgMove {
+  0% { background-position: 0% }
+  50% { background-position: 100% }
+  100% { background-position: 0% }
+}
+
+/* vidro */
+.glass {
+  background: rgba(255,255,255,0.25);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+}
+
+/* header */
+header {
+  padding: 30px;
+  text-align: center;
+}
+
+/* hero */
+.hero {
+  height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.overlay {
+  padding: 40px;
+  text-align: center;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  color: white;
+  cursor: pointer;
+}
+
+/* serviços */
+.services {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.card {
+  padding: 25px;
+  animation: colorShift 6s ease-in-out infinite;
+}
+
+/* animação suave de cores (estilo iOS feminino) */
+@keyframes colorShift {
+  0% {
+    background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+  }
+  25% {
+    background: linear-gradient(135deg, #fad0c4, #eab1ea);
+  }
+  50% {
+    background: linear-gradient(135deg, #ffecd2, #fcb69f);
+  }
+  75% {
+    background: linear-gradient(135deg, #eadaa3, #fda085);
+  }
+  50% {
+    background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+  }
+}
+
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* about */
+.about {
+  margin: 20px;
+  padding: 30px;
+  text-align: center;
+}
+
+/* contacto */
+.contact {
+  padding: 40px 20px;
+}
+
+.contact div {
+  padding: 30px;
+  text-align: center;
+}
+
+/* footer */
+.footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+.footer span {
+  display: block;
+  margin-top: 5px;
+  font-size: 13px;
+}
+
+/* whatsapp */
+#whatsappBtn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 15px 20px;
+  border-radius: 50px;
+  background: linear-gradient(135deg, #25D366, #128C7E);
+  color: white;
+  cursor: pointer;
+}
+
+@media (max-width:600px){
+  .hero {
+    height: 60vh;
+  }
+}
+
+.floating-images {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: -1;
+}
+
+.floating-images img {
+  position: absolute;
+  width: 80px;
+  opacity: 0.25;
+  animation: fall linear infinite;
+}
+
+/* animação de queda */
+@keyframes fall {
+  from {
+    transform: translateY(-100px);
+  }
+  to {
+    transform: translateY(110vh);
+  }
+}
+.socials a {
+  font-size: 24px;
+  color: #333;
+  padding: 12px;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.6);
+  backdrop-filter: blur(10px);
+  transition: 0.3s;
+}
+
+.socials a:hover {
+  transform: scale(1.2);
+  color: #ff4da6;
+}
